@@ -10,9 +10,10 @@ const EVENTS = [
 ];
 
 const TEAM = [
-  { name: "Somsubhra",  role: "",        photo: "", links: [{ label: "linkedin", url: "https://www.linkedin.com/in/somsubhrad/" }] },
-  { name: "Pranshu",  role: "",        photo: "", links: [{ label: "linkedin", url: "https://in.linkedin.com/in/pransh-jais" }] },
-  { name: "Soumedhik",  role: "",        photo: "", links: [{ label: "linkedin", url: "https://ae.linkedin.com/in/soumedhik-bharati" }] },
+  { name: "Somsubhra",  role: "steering",        photo: "", links: [{ label: "linkedin", url: "https://www.linkedin.com/in/somsubhrad/" }] },
+  { name: "Soumedhik",  role: "steering",        photo: "", links: [{ label: "linkedin", url: "https://ae.linkedin.com/in/soumedhik-bharati" }] },
+   { name: "Pranshu",  role: "",        photo: "", links: [{ label: "linkedin", url: "https://in.linkedin.com/in/pransh-jais" }] },
+   { name: "Chirantan",  role: "",        photo: "", links: [{ label: "", url: "" }] },
 ];
 
 const $  = (s, r = document) => r.querySelector(s);
