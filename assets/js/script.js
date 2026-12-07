@@ -175,3 +175,26 @@ setInterval(() => {
     }, 400);
 
 }, 2000);
+
+/* ---------- ROT13 ---------- */
+function decodeEmail(encoded) {
+  return encoded.replace(/[a-zA-Z]/g, function(c) {
+    return String.fromCharCode(
+      c.charCodeAt(0) + (c.toLowerCase() <= 'm' ? 13 : -13)
+    );
+  });
+}
+
+const emails = [
+  "fvtznypbzzhavgl@tbbtyrtebhcf.pbz",
+  "fvtzny-bjare@clguba.bet".replace(" ", "")
+];
+
+emails.forEach((encoded, index) => {
+  const email = decodeEmail(encoded);
+  const link = document.getElementById("email" + (index + 1));
+
+  link.href = "mailto:" + email;
+  link.textContent = email;
+});
+
