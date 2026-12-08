@@ -5,193 +5,270 @@
 <html lang="en">
 {% include base.html %}
 <body>
+<a class="skip" href="#top">Skip to content</a>
 
-  <!-- ============ MENU (hamburger + full-screen overlay) ============ -->
+<!-- ============ TOP BAR + MENU ============ -->
 {% include nav.html %}
 
   <main id="top">
 
     <!-- ============ HERO ============ -->
     <section class="hero">
-      <div class="hero-text">
-        <h1 id="welcome-text">Welcome!</h1>
-        <p class="hero-dates">
-          Where AI-ML and Python enthusiasts come together ...<br>
-
-        </p>
-
-        <a class="btn" href="https://mlseries.pythonanywhere.com/" target="_blank">Join the community <i class="fa-solid fa-users"></i></a>
-      </div>
-      <div class="hero-art">
-        <img src="{{ '/assets/images/sigmal_logo.png' | relative_url }}" alt="SiGMaL">
+      <canvas id="net" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow"><span id="welcome-text">Welcome!</span></p>
+          <h1>Where AI-ML and Python enthusiasts
+            <span class="underlined">come together<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M3 11 C 55 2, 110 16, 160 8 S 262 4, 297 10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span><span class="ellipsis">…</span>
+          </h1>
+          <p class="lede">A free, volunteer-run student community for learning machine learning by doing it, together. Talks, workshops, paper circles and weekend builds.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://mlseries.pythonanywhere.com" target="_blank" rel="noopener">Join the community <i class="fa-solid fa-users"></i></a>
+            <a class="btn btn-ghost" href="#activities">See what we do</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="sticker-logo">
+            <img src="{{ '/assets/images/sigmal_logo.png' | relative_url }}" alt="SiGMaL">
+          </div>
+          <span class="tag tag-1">python</span>
+          <span class="tag tag-2">pytorch</span>
+          <span class="tag tag-3">ml</span>
+          <span class="tag tag-4">ai</span>
+        </div>
       </div>
     </section>
+
+    <!-- ============ TOPIC RIBBON ============ -->
+    <div class="ribbon" aria-label="Topics we love">
+      <div class="ribbon-track">
+        <span>Machine learning ✦ Deep learning ✦ NLP &amp; LLMs ✦ Computer vision ✦ MLOps ✦ Data engineering ✦ Ethics &amp; fairness ✦ Python ✦ </span>
+        <span aria-hidden="true">Machine learning ✦ Deep learning ✦ NLP &amp; LLMs ✦ Computer vision ✦ MLOps ✦ Data engineering ✦ Ethics &amp; fairness ✦ Python ✦ </span>
+      </div>
+    </div>
 
     <!-- ============ ABOUT + STATS ============ -->
     <section class="block" id="about">
-      <h2>Who Are We?</h2>
-      <p>Student Interest Group for Machine Learning (SiGMaL) is a community-driven initiative centred around Python and its diverse applications, particularly in <code>Artificial Intelligence</code>, <code>Machine Learning</code> and computational problem-solving.​ Our aim is to enrich students' academic and technical journeys by fostering a thriving virtual community driven by online volunteering, engagement, creativity and collaborative learning.
-</p>
-      <p>We strive to bring together Python enthusiasts, beginners, tinkerers, researchers and industry practitioners to learn, share knowledge and explore the possibilities of the Python ecosystem.​ Everything we run is free, volunteer-led and open to everyone.<br>Moving forward, we ​p​lan to grow SiGMaL into a larger, more inclusive​ and vibrant community that encourages collaboration, knowledge-sharing, innovation​ and meaningful connections among our members.</p>
+      <div class="wrap two-col">
+        <div class="col-head reveal">
+          <span class="kicker">01 · About</span>
+          <h2>Who are we?</h2>
+        </div>
+        <div class="prose reveal">
+          <p>Student Interest Group for Machine Learning (SiGMaL) is a community-driven initiative centred around Python and its diverse applications, particularly in <code>Artificial Intelligence</code>, <code>Machine Learning</code> and computational problem-solving. Our aim is to enrich students' academic and technical journeys by fostering a thriving virtual community driven by online volunteering, engagement, creativity and collaborative learning.</p>
+          <p>We strive to bring together Python enthusiasts, beginners, tinkerers, researchers and industry practitioners to learn, share knowledge and explore the possibilities of the Python ecosystem. Everything we run is free, volunteer-led and open to everyone.</p>
+          <p>Moving forward, we plan to grow SiGMaL into a larger, more inclusive and vibrant community that encourages collaboration, knowledge-sharing, innovation and meaningful connections among our members.</p>
+        </div>
+      </div>
 
-      <ul class="stats">
-        <li><strong data-count="3">3</strong><span>Years</span></li>
-        <li><strong data-count="12">12</strong><span>Workshops</span></li>
-        <li><strong data-count="10">10</strong><span>Events</span></li>
-        <li><strong data-count="3000">3000</strong><span>Members</span></li>
-      </ul>
+      <div class="wrap">
+        <ul class="stats reveal">
+          <li class="stat s1"><strong data-count="3">3</strong><span>Years</span></li>
+          <li class="stat s2"><strong data-count="12">12</strong><span>Workshops</span></li>
+          <li class="stat s3"><strong data-count="10">10</strong><span>Events</span></li>
+          <li class="stat s4"><strong data-count="3000">3000</strong><span>Members</span></li>
+        </ul>
+      </div>
     </section>
 
     <!-- ============ ACTIVITIES ============ -->
-    <section class="block" id="activities">
-      <h2>One session, many ways in</h2>
-      <p>Pick the format that fits you. Nobody needs to be an expert to walk in.</p>
-      <div class="grid2">
-        <article>
-          <h3>Talks</h3>
-          <p>20 to 30 minutes on something you built, broke or learnt. Models, tools, research, careers.</p>
-        </article>
-        <article>
-          <h3>Workshops</h3>
-          <p>Laptops open, code along, leave with a working notebook. Python, NumPy, PyTorch and beyond.</p>
-        </article>
-        <article>
-          <h3>Paper reading circles</h3>
-          <p>One paper, one small group. Everyone gets a turn to explain a section and ask questions.</p>
-        </article>
-        <article>
-          <h3>Contests</h3>
-          <p>ML challenges and weekend builds.</p>
-        </article>
+    <section class="block alt" id="activities">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">02 · What we do</span>
+          <h2>One session, many ways in</h2>
+          <p>Pick the format that fits you. Nobody needs to be an expert to walk in.</p>
+        </div>
+
+        <div class="grid2">
+          <article class="card c-blue reveal">
+            <span class="num">01</span>
+            <h3>Talks</h3>
+            <p>20 to 30 minutes on something you built, broke or learnt. Models, tools, research, careers.</p>
+          </article>
+          <article class="card c-coral reveal">
+            <span class="num">02</span>
+            <h3>Workshops</h3>
+            <p>Laptops open, code along, leave with a working notebook. Python, NumPy, PyTorch and beyond.</p>
+          </article>
+          <article class="card c-sun reveal">
+            <span class="num">03</span>
+            <h3>Paper reading circles</h3>
+            <p>One paper, one small group. Everyone gets a turn to explain a section and ask questions.</p>
+          </article>
+          <article class="card c-ink reveal">
+            <span class="num">04</span>
+            <h3>Contests</h3>
+            <p>ML challenges and weekend builds.</p>
+          </article>
+        </div>
       </div>
-      <p class="topics">Topics we love: ML, deep learning, NLP &amp; LLMs, computer vision, MLOps, data engineering, ethics &amp; fairness.</p>
     </section>
 
     <!-- ============ EVENTS ============ -->
     <section class="block" id="events">
-      <h2>Next up ...</h2>
-      <p class="next"><strong>Next session:</strong> date and venue coming soon. <a href="join-us.pdf">Join</a> our community group and you'll hear the moment registrations open. Free, open to all students.</p>
-      <a class="btn" href="/events" target="_blank">All Events</a>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">03 · Events</span>
+          <h2>Next up<span class="ellipsis">…</span></h2>
+        </div>
 
-      <h3 class="sub">Recent events</h3>
-      <ul class="events" id="past-events">
-        <!-- Rendered by script.js from the EVENTS array -->
-        <noscript><li>Enable JavaScript to see past events.</li></noscript>
-      </ul>
+        <div class="ticket reveal">
+          <div class="ticket-main">
+            <span class="ticket-label">Next session</span>
+            <p>Date and venue coming soon. <a href="join-us.pdf">Join</a> our community group and you'll hear the moment registrations open. Free, open to all students.</p>
+          </div>
+          <a class="btn btn-primary" href="/events" target="_blank">All events <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <h3 class="sub reveal">Recent events</h3>
+        <ul class="events" id="past-events">
+          <noscript><li>Enable JavaScript to see past events.</li></noscript>
+        </ul>
+      </div>
     </section>
 
     <!-- ============ SPEAK ============ -->
-    <section class="block" id="speak">
-      <h2>Call for Proposals</h2>
-      <p>First-time speakers, seniors, students and industry folks all share the same stage. Pick the length that fits your idea. Sessions may be recorded for our channel. Acceptance decisions are on cores, steering team members.</p>
-      <ul class="plain">
-        <li><strong>Lightning talk</strong> 5 min</li>
-        <li><strong>Full talk</strong> 20 to 30 min</li>
-        <li><strong>Workshop</strong> 60 to 90 min, hands-on</li>
-        <li><strong>Paper reading</strong> 45 min, discussion-led</li>
-      </ul>
-      <a class="btn" href="mailto:sigmalcommunity@googlegroups.com?subject=SiGMaL%20session%20proposal">Propose a session</a>
+    <section class="block alt" id="speak">
+      <div class="wrap two-col">
+        <div class="col-head reveal">
+          <span class="kicker">04 · Speak</span>
+          <h2>Call for Proposals</h2>
+        </div>
+        <div class="reveal">
+          <p class="prose-p">First-time speakers, seniors, students and industry folks all share the same stage. Pick the length that fits your idea. Sessions may be recorded for our channel. Acceptance decisions are made by the core and steering team members.</p>
+          <ul class="formats">
+            <li><b>5<small>min</small></b><span>Lightning talk</span></li>
+            <li><b>20–30<small>min</small></b><span>Full talk</span></li>
+            <li><b>60–90<small>min</small></b><span>Workshop, hands-on</span></li>
+            <li><b>45<small>min</small></b><span>Paper reading, discussion-led</span></li>
+          </ul>
+          <a class="btn btn-primary" href="mailto:sigmalcommunity@googlegroups.com?subject=SiGMaL%20session%20proposal">Propose a session <i class="fa-solid fa-paper-plane"></i></a>
+        </div>
+      </div>
     </section>
 
     <!-- ============ VOLUNTEER ============ -->
     <section class="block" id="volunteer">
-      <h2>Help us run the room</h2>
-      <p>Every session is put together by <a href="call-for-volunteers.pdf">volunteers</a>. Pick what you're good at, or tell us something new.</p>
-      <ul class="plain cols">
-        <li>Graphic design</li>
-        <li>Social media</li>
-        <li>Content writing</li>
-        <li>PR, outreach</li>
-        <li>Video editing</li>
-        <li>Web dev.</li>
-        <li>Logistics &amp; tech.</li>
-      </ul>
-      <a class="btn" data-zite-id="t1qttcggvd" data-zite-embed-type="popup" data-zite-inherit-parameters data-zite-popup-size="large">Volunteer with us <i class="fa-solid fa-link"></i></a><script src="https://server.zite.com/embed/v2-zite/"></script>
+      <div class="wrap two-col">
+        <div class="col-head reveal">
+          <span class="kicker">05 · Volunteer</span>
+          <h2>Help us run the room</h2>
+        </div>
+        <div class="reveal">
+          <p class="prose-p">Every session is put together by <a href="call-for-volunteers.pdf">volunteers</a>. Pick what you're good at, or tell us something new.</p>
+          <ul class="chips">
+            <li>Graphic design</li>
+            <li>Social media</li>
+            <li>Content writing</li>
+            <li>PR, outreach</li>
+            <li>Video editing</li>
+            <li>Web dev.</li>
+            <li>Logistics &amp; tech.</li>
+          </ul>
+          <a class="btn btn-primary" data-zite-id="t1qttcggvd" data-zite-embed-type="popup" data-zite-inherit-parameters data-zite-popup-size="large">Volunteer with us <i class="fa-solid fa-link"></i></a><script src="https://server.zite.com/embed/v2-zite/"></script>
+        </div>
+      </div>
     </section>
 
-
     <!-- ============ TEAM ============ -->
-    <section class="block" id="team">
-      <h2>Team</h2>
-      <p>The passionate people who make this community happen. Everyone contributes voluntarily, but some take on greater responsibilities and dedicate extra time and effort to keeping the group running.</p>
-      <p>This is an initial list. Following the initiative's transformation and decision to make it 'open-to-all', the team is evolving, with many more people expected to join and contribute along the way!!</p>
-      <div class="team" id="team-grid">
-        <!-- Rendered by script.js from the TEAM array -->
+    <section class="block alt" id="team">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">06 · People</span>
+          <h2>Team</h2>
+          <p>The passionate people who make this community happen. Everyone contributes voluntarily, but some take on greater responsibilities and dedicate extra time and effort to keeping the group running.</p>
+          <p class="note">This is an initial list. Following the initiative's transformation and decision to make it 'open-to-all', the team is evolving, with many more people expected to join and contribute along the way!</p>
+        </div>
+        <div class="team" id="team-grid"></div>
       </div>
     </section>
 
     <!-- ============ PARTNERS ============ -->
     <section class="block" id="partners">
-      <h2>Supporting Communities</h2>
-      <p>Huge thanks to everyone who motivate us to make these sessions possible.</p>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">07 · Thanks</span>
+          <h2>Supporting Communities</h2>
+          <p>Huge thanks to everyone who motivates us to make these sessions possible.</p>
+        </div>
 
-      <!-- TODO: replace each placeholder with <li><a href="..."><img src="partners/x.png" alt="Name"></a></li> -->
+        <h3 class="tier reveal">Community Partners</h3>
+        <ul class="logos reveal">
+          <li><img src="{{ '/assets/images/psf-logo.png' | relative_url }}" alt="Python Software Foundation"></li>
+        </ul>
 
-      <h3 class="tier">Community Partners</h3>
-      <ul class="logos">
-        <li class="logo-ph"><img src="{{ '/assets/images/psf-logo.png' | relative_url }}" alt="Python Software Foundation"></li>
-        <!--<li class="logo-ph">Community B</li>
-        <li class="logo-ph">Community C</li>-->
-      </ul>
-
-      <p class="after"><a href="mailto:sigmalcommunity@googlegroups.com?subject=Partnering%20with%20SiGMaL">Want to partner with or support us</a>?</p>
-    </section>
-
-    <!-- ============ FAQ ============ -->
-    <section class="block" id="faq">
-      <h2>FAQ</h2>
-      <details>
-        <summary>Do I need prior ML experience?</summary>
-        <p>No. We run beginner-friendly sessions alongside advanced ones, and each event is labelled so you know what to expect.</p>
-      </details>
-      <details>
-        <summary>Is it free?</summary>
-        <p>As of now, every event has been free for attendees. We may need partners or sponsors for future events to keep the initiative free for students.</p>
-      </details>
-      <details>
-        <summary>How can I give a talk or propose an event?</summary>
-        <p>Check the <a href="#speak">Speak</a> section. First-time speakers or organizers are very welcome and we'll help you shape the idea.</p>
-      </details>
-      <details>
-        <summary>Where can I find past talks and materials?</summary>
-        <p>Slides, notebooks and recordings from past sessions are on our GitHub and YouTube channel, linked in the footer.</p>
-      </details>
-      <details>
-        <summary>How to get in touch with the team?</summary>
-        <p>Zulip, Whatsapp or send us an email. Please understand that everyone in the team is contributing voluntarily, the passion keeps the initiative running. Please refrain from calling and reaching out through multiple channels.. give us time to reply back. We do check all emails and messages.</p>
-      </details>
-    </section>
-
-    <!-- ============ JOIN ============ -->
-    <section class="block" id="join">
-      <h2>Save yourself a seat at the next one</h2>
-      <p><a href="join-us.pdf">Join</a> to hear about it first.</p>
-      <div class="btn-row">
-        <a class="btn" href="https://chat.whatsapp.com/H2VfUeFShKJ4P0HEITV2PH" target="_blank">Join WhatsApp community <i class="fa-solid fa-arrow-up-right-from-square"></i>
-</a>
-        <a class="btn" href="https://sigmal.zulipchat.com/login/" target="_blank">Join Zulip <i class="fa-solid fa-arrow-up-right-from-square"></i>
-</a>
+        <p class="after"><a href="mailto:sigmalcommunity@googlegroups.com?subject=Partnering%20with%20SiGMaL">Want to partner with or support us?</a></p>
       </div>
     </section>
 
-    <!-- ============ CODE OF CONDUCT ============ -->
-    <section class="block" id="coc">
-      <h2>Code of Conduct</h2>
-      <p>SiGMaL is a harassment-free space for everyone. Be respectful, be kind, credit others' work and ask before you assume. If something feels off, tell any core or write to <a href="mailto:sigmalcommunity@googlegroups.com">sigmalcommunity@googlegroups.com</a> and we'll act on it. <a href="/coc">Read More</a>.</p>
+    <!-- ============ FAQ ============ -->
+    <section class="block alt" id="faq">
+      <div class="wrap two-col">
+        <div class="col-head reveal">
+          <span class="kicker">08 · FAQ</span>
+          <h2>Good questions</h2>
+        </div>
+        <div class="faq reveal">
+          <details>
+            <summary>Do I need prior ML experience?</summary>
+            <p>No. We run beginner-friendly sessions alongside advanced ones, and each event is labelled so you know what to expect.</p>
+          </details>
+          <details>
+            <summary>Is it free?</summary>
+            <p>As of now, every event has been free for attendees. We may need partners or sponsors for future events to keep the initiative free for students.</p>
+          </details>
+          <details>
+            <summary>How can I give a talk or propose an event?</summary>
+            <p>Check the <a href="#speak">Speak</a> section. First-time speakers or organizers are very welcome and we'll help you shape the idea.</p>
+          </details>
+          <details>
+            <summary>Where can I find past talks and materials?</summary>
+            <p>Slides, notebooks and recordings from past sessions are on our GitHub and YouTube channel, linked in the footer.</p>
+          </details>
+          <details>
+            <summary>How to get in touch with the team?</summary>
+            <p>Zulip, WhatsApp or send us an email. Please understand that everyone in the team is contributing voluntarily; the passion keeps the initiative running. Please refrain from calling and reaching out through multiple channels. Give us time to reply. We do check all emails and messages.</p>
+          </details>
+        </div>
+      </div>
     </section>
 
-     <section class="block" id="coc">
-      <h2>Privacy Policy</h2>
-      <p>All registration data remains safely with the team and is never shared externally. Please refer to Zulip's policies to understand how they collect data when you interact in the forum.</p>
-      <h2>Terms</h2>
-        <p>As this is a voluntary, non-commercial interest group, all members participate entirely of their own free will. In the event of any disagreement, dispute or difference of opinion, the decision of the steering team and core members shall be considered final. By joining the group, members voluntarily acknowledge and agree to abide by its CoC, guidelines and decisions.
+    <!-- ============ JOIN ============ -->
+    <section class="join" id="join">
+      <div class="wrap">
+        <div class="join-card reveal">
+          <h2>Save yourself a seat at the next one</h2>
+          <p><a href="join-us.pdf">Join</a> to hear about it first.</p>
+          <div class="btn-row">
+            <a class="btn btn-light" href="https://chat.whatsapp.com/H2VfUeFShKJ4P0HEITV2PH" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Join WhatsApp community</a>
+            <a class="btn btn-outline" href="https://sigmal.zulipchat.com/login/" target="_blank" rel="noopener">Join Zulip <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</p>
+    <!-- ============ CODE OF CONDUCT / PRIVACY / TERMS ============ -->
+    <section class="block fine" id="coc">
+      <div class="wrap fine-grid">
+        <div>
+          <h2>Code of Conduct</h2>
+          <p>SiGMaL is a harassment-free space for everyone. Be respectful, be kind, credit others' work and ask before you assume. If something feels off, tell any core or write to <a href="mailto:sigmalcommunity@googlegroups.com">sigmalcommunity@googlegroups.com</a> and we'll act on it. <a href="/coc">Read more</a>.</p>
+        </div>
+        <div id="privacy">
+          <h2>Privacy Policy</h2>
+          <p>All registration data remains safely with the team and is never shared externally. Please refer to Zulip's policies to understand how they collect data when you interact in the forum.</p>
+        </div>
+        <div id="terms">
+          <h2>Terms</h2>
+          <p>As this is a voluntary, non-commercial interest group, all members participate entirely of their own free will. In the event of any disagreement, dispute or difference of opinion, the decision of the steering team and core members shall be considered final. By joining the group, members voluntarily acknowledge and agree to abide by its CoC, guidelines and decisions.</p>
+        </div>
+      </div>
     </section>
 
   </main>
 
-  <!-- ============ FOOTER ============ -->
+<!-- ============ FOOTER ============ -->
 {% include foo.html %}
 
 <script src="{{ '/assets/js/script.js' | relative_url }}"></script>
