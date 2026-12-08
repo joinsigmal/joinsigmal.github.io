@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Disallow: /archive/
+
+Sitemap: https://joinsigmal.github.io/sitemap.xml
