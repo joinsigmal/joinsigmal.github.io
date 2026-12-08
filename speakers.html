@@ -4,6 +4,7 @@
 <!Doctype html>
 <html lang="en">
 {% include base.html %}
+<head>
 <style>
 /* ---------- Page header ---------- */
 .page-head { padding: 110px var(--pad) 0; }
@@ -83,6 +84,7 @@
 </style>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 
   <!-- ============ MENU (same as home page) ============ -->
 {% include nav.html %}
@@ -90,9 +92,10 @@
   <main id="top">
 
     <!-- ============ PAGE HEADER ============ -->
-    <section class="page-head">
+    <section class="block">
+     <div class="wrap">
       <h1>Our wonderful guest speakers</h1>
-      <p class="page-lead">Professors, researchers and engineers who took the time to share their knowledge with the SiGMaL community. Thank you!</p>
+      <p>Professors, researchers and engineers who took the time to share their knowledge with the SiGMaL community. Thank you!</p>
       <p class="count" id="speaker-count" aria-live="polite"></p>
     </section>
 
@@ -101,7 +104,7 @@
       <ul class="speakers" id="speakers-grid">
         <noscript><li>Enable JavaScript to see our speakers.</li></noscript>
       </ul>
-    </section>
+    </div></section>
 
     <!-- ============ CTA ============ -->
     <section class="block">
