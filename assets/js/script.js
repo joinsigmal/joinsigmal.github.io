@@ -14,9 +14,10 @@ const EVENTS = [
 // photo: optional image path | links: optional { linkedin, github, x, web }
 const TEAM = [
   { name: "Somsubhra",  role: "steering", photo: "", links: {linkedin: "ttps://www.linkedin.com/in/somsubhrad/"}},
-  { name: "Soumedhik",  role: "steering", photo: "", links: {linkedin: "https://ae.linkedin.com/in/soumedhik-bharati"}},
+  { name: "Soumedhik",  role: "", photo: "", links: {linkedin: "https://ae.linkedin.com/in/soumedhik-bharati"}},
+  { name: "Balasurya",  role: "",  photo: "", links: {linkedin: "https://in.linkedin.com/in/balasurya-k"}},
    { name: "Pranshu",  role: "",  photo: "", links: {linkedin: "https://in.linkedin.com/in/pransh-jais"}},
-   { name: "Chirantan",  role: "", photo: "", links: {}},
+   { name: "Chirantan",  role: "vol", photo: "", links: {}},
 ];
 
 /* ---------- ROT13 ---------- */
